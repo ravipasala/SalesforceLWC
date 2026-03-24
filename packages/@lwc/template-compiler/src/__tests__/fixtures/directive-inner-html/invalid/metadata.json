@@ -95,6 +95,30 @@
                 "length": 70
             },
             "url": ""
+        },
+        {
+            "code": 1215,
+            "message": "LWC1215: Invalid lwc:inner-html usage on element \"<input>\". The directive can't be used on a void element.",
+            "level": 1,
+            "location": {
+                "line": 27,
+                "column": 5,
+                "start": 938,
+                "length": 32
+            },
+            "url": ""
+        },
+        {
+            "code": 1215,
+            "message": "LWC1215: Invalid lwc:inner-html usage on element \"<br>\". The directive can't be used on a void element.",
+            "level": 1,
+            "location": {
+                "line": 28,
+                "column": 5,
+                "start": 975,
+                "length": 29
+            },
+            "url": ""
         }
     ]
 }

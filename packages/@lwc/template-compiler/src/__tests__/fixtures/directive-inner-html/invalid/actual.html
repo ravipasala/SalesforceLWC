@@ -22,4 +22,8 @@
 
     <!-- Invalid usage on <lwc:component lwc:is={}> -->
     <lwc:component lwc:is={ctor} lwc:inner-html={content}></lwc:component>
+
+    <!-- Invalid usage on void elements -->
+    <input lwc:inner-html={content}>
+    <br lwc:inner-html={content}>
 </template>
