@@ -52,8 +52,8 @@
     },
     "dependencies": {
         "@lwc/shared": "9.0.3",
-        "postcss": "~8.5.8",
-        "postcss-selector-parser": "~7.1.1",
+        "postcss": "~8.5.15",
+        "postcss-selector-parser": "~7.1.4",
         "postcss-value-parser": "~4.2.0"
     }
 }
